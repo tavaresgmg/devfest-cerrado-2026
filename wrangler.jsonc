@@ -1,0 +1,51 @@
+{
+	"$schema": "node_modules/wrangler/config-schema.json",
+	"name": "devfest-cerrado",
+	"main": "worker/index.ts",
+	"workers_dev": false,
+	"preview_urls": false,
+	"routes": [
+		{ "pattern": "app.example.com", "custom_domain": true }
+	],
+	"vars": { "VAPID_PUBLIC": "" },
+	"secrets": { "required": ["HMAC_KEY", "STAFF_PASSWORD_HASH", "VAPID_PRIVATE"] },
+	"ratelimits": [
+		{ "name": "LOGIN_ORIGIN_LIMIT", "namespace_id": "26112501", "simple": { "limit": 2400, "period": 60 } },
+		{ "name": "LOGIN_ACCOUNT_LIMIT", "namespace_id": "26112502", "simple": { "limit": 8, "period": 60 } },
+		{ "name": "SPEAKER_LOGIN_LIMIT", "namespace_id": "26112507", "simple": { "limit": 45, "period": 60 } },
+		{ "name": "STAFF_LOGIN_LIMIT", "namespace_id": "26112505", "simple": { "limit": 6, "period": 60 } }
+	],
+	"compatibility_date": "2026-10-01",
+	"rules": [{ "type": "Data", "globs": ["**/*.webp"], "fallthrough": true }],
+	"assets": {
+		"directory": "build",
+		"binding": "ASSETS",
+		"run_worker_first": ["/api/*", "/q/*", "/img/mascotes/*", "/equipe", "/equipe/*"],
+		"not_found_handling": "single-page-application"
+	},
+	"d1_databases": [{ "binding": "DB", "database_name": "dfc26", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "worker/migrations" }],
+	// Sorteio ao vivo: um Durable Object mantém os WebSockets (worker/raffle-object.ts, classe Raffle)
+	"durable_objects": { "bindings": [{ "name": "RAFFLE", "class_name": "Raffle" }] },
+	"migrations": [{ "tag": "v1", "new_sqlite_classes": ["Raffle"] }],
+	// Push: a cada minuto gera os lembretes e esvazia a fila (worker/push.ts). Sem VAPID_PUBLIC e o secret VAPID_PRIVATE, o push fica desligado.
+	"triggers": { "crons": ["* * * * *"] },
+	"observability": { "enabled": true },
+	// Ambiente de teste da organização: banco próprio e modo demo (relógio simulado, códigos de teste). Deploy: npm run deploy:teste
+	"env": {
+		"teste": {
+			"name": "devfest-cerrado-teste",
+			"workers_dev": true,
+			"routes": [],
+			"secrets": { "required": ["HMAC_KEY", "STAFF_PASSWORD_HASH", "VAPID_PRIVATE"] },
+			"ratelimits": [
+				{ "name": "LOGIN_ORIGIN_LIMIT", "namespace_id": "26112503", "simple": { "limit": 2400, "period": 60 } },
+				{ "name": "LOGIN_ACCOUNT_LIMIT", "namespace_id": "26112504", "simple": { "limit": 8, "period": 60 } },
+				{ "name": "SPEAKER_LOGIN_LIMIT", "namespace_id": "26112508", "simple": { "limit": 45, "period": 60 } },
+				{ "name": "STAFF_LOGIN_LIMIT", "namespace_id": "26112506", "simple": { "limit": 6, "period": 60 } }
+			],
+			"vars": { "DEMO": "1", "VAPID_PUBLIC": "" },
+			"durable_objects": { "bindings": [{ "name": "RAFFLE", "class_name": "Raffle" }] },
+			"d1_databases": [{ "binding": "DB", "database_name": "dfc26-teste", "database_id": "00000000-0000-0000-0000-000000000000", "migrations_dir": "worker/migrations" }]
+		}
+	}
+}

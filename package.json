@@ -1,0 +1,54 @@
+{
+	"name": "devfest-cerrado",
+	"private": true,
+	"version": "1.0.0",
+	"type": "module",
+	"scripts": {
+		"dev": "mkdir -p build && concurrently -k -n api,web -c yellow,blue \"wrangler dev --env teste --env-file .secrets/local.env --port 8787\" \"VITE_DEMO=1 vite dev --host\"",
+		"build": "vite build",
+		"preview": "vite preview",
+		"prepare": "svelte-kit sync || echo ''",
+		"check": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json && tsc -p worker",
+		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
+		"test:e2e": "playwright install chromium && playwright test",
+		"test": "npm run test:map && npm run test:schedule && npm run test:api && npm run test:push && npm run test:e2e",
+		"deploy": "VITE_DEMO=0 vite build && wrangler deploy --env=\"\" --secrets-file .secrets/producao.env",
+		"deploy:teste": "VITE_DEMO=1 vite build && wrangler deploy --env teste --secrets-file .secrets/teste.env",
+		"db:init:local": "wrangler d1 execute DB --env teste --local --file worker/schema.sql && wrangler d1 migrations apply DB --env teste --local",
+		"db:migrate:local": "wrangler d1 migrations apply DB --env teste --local",
+		"test:api": "node tests/api/api.check.mjs",
+		"test:push": "node tests/api/push.check.mjs",
+		"test:schedule": "python3 tests/unit/schedule.check.py",
+		"test:map": "node --experimental-strip-types tests/unit/map-route.check.ts"
+	},
+	"devDependencies": {
+		"@cloudflare/workers-types": "^5.20261024.1",
+		"@playwright/test": "^1.60.0",
+		"@sveltejs/adapter-static": "^4.0.0",
+		"@sveltejs/kit": "^3.0.0",
+		"@sveltejs/vite-plugin-svelte": "^7.2.0",
+		"@types/node": "^26.6.5",
+		"barcode-detector": "^3.2.3",
+		"concurrently": "^10.0.6",
+		"hono": "^4.13.13",
+		"qrcode-generator": "^2.0.4",
+		"svelte": "^5.57.1",
+		"svelte-check": "^4.6.0",
+		"typescript": "^6.0.3",
+		"vite": "^8.3.0",
+		"wrangler": "^4.152.0",
+		"zxing-wasm": "^3.1.6"
+	},
+	"imports": {
+		"#lib": "./src/lib/index.js",
+		"#lib/*": "./src/lib/*"
+	},
+	"allowScripts": {
+		"esbuild@0.28.2": true,
+		"workerd@1.20261019.1": true
+	},
+	"dependencies": {
+		"@2toad/profanity": "3.3.0",
+		"toxibr": "1.3.0"
+	}
+}

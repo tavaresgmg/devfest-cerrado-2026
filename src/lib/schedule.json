@@ -1,0 +1,1064 @@
+{
+  "source": "https://devfestcerrado.com.br/",
+  "importedAt": "2026-11-28",
+  "tracks": {
+    "ia": "IA Generativa e Agentes",
+    "cloud": "Cloud, Dados e IA Aplicada",
+    "seguranca": "Segurança e DevOps",
+    "web": "Engenharia de Software, Produto e Agtech",
+    "carreira": "UX/UI e Carreira",
+    "workshops": "Workshops"
+  },
+  "sessions": [
+    {
+      "id": "dfc26-c3",
+      "start": 440,
+      "end": 510,
+      "title": "Credenciamento & Café da manhã & Networking",
+      "track": "geral",
+      "room": "Credenciamento",
+      "sp": [],
+      "desc": "Programação provisória. Horário, local e conteúdo sujeitos a alteração."
+    },
+    {
+      "id": "dfc26-c4",
+      "start": 510,
+      "end": 540,
+      "title": "Abertura",
+      "track": "geral",
+      "room": "Auditório",
+      "sp": [],
+      "desc": "Programação provisória. Horário, local e conteúdo sujeitos a alteração."
+    },
+    {
+      "id": "dfc26-c6",
+      "start": 620,
+      "end": 670,
+      "title": "Do código ao board: o dev que a era da IA vai precisar",
+      "track": "geral",
+      "room": "Auditório",
+      "sp": [
+        "p4"
+      ],
+      "desc": "Programação provisória. Horário, local e conteúdo sujeitos a alteração."
+    },
+    {
+      "id": "dfc26-c8",
+      "start": 670,
+      "end": 675,
+      "title": "Deslocamento",
+      "track": "geral",
+      "room": "Workshops",
+      "sp": [],
+      "desc": "Programação provisória. Horário, local e conteúdo sujeitos a alteração."
+    },
+    {
+      "id": "dfc26-c9",
+      "start": 675,
+      "end": 735,
+      "title": "Ajustando o Gemma para Recuperação de Fatos: Uma Abordagem Baseada em MeMo para Sistemas RAG de Próxima Geração",
+      "track": "ia",
+      "room": "Auditório",
+      "sp": [
+        "p5"
+      ],
+      "desc": "Esta apresentação explora uma implementação prática, de ponta a ponta, da arquitetura Memory Model (MeMo), oferecendo uma abordagem convincente para desenvolvedores que constroem pipelines agênticos avançados ou que buscam aprimorar a memória de Large Language Models (LLMs) além do Retrieval-Augmented Generation (RAG) tradicional. Os participantes serão guiados por um notebook Colab abrangente que demonstra uma estrutura de dois modelos, que separa o raciocínio da recuperação de fatos. A sessão cobre o pipeline técnico completo — da extração automatizada de fatos, consolidação semântica e síntese entre documentos para raciocínio multi-hop — até a execução final de um loop de inferência multi-turn que orquestra o Gemini como modelo Executivo, para decomposição de perguntas e síntese, junto a um Gemma ajustado com LoRA via KerasHub, atuando como o Modelo de Memória parametrizado."
+    },
+    {
+      "id": "dfc26-d9",
+      "start": 675,
+      "end": 735,
+      "title": "Orquestrando Data Pipelines com Leoflow no GKE e BigQuery",
+      "track": "cloud",
+      "room": "Auditório",
+      "sp": [
+        "p9"
+      ],
+      "desc": "A orquestração de dados moderna exige escalabilidade e isolamento que arquiteturas monolíticas muitas vezes não conseguem entregar. Mas e se o seu orquestrador atuasse, na sua essência, estritamente como uma máquina de estado altamente eficiente?\n\n​Nesta apresentação, vamos dissecar o Leoflow: um control plane container-native escrito em Go que reimagina o ecossistema do Airflow. Tratando cada pipeline como puras transições de estados finitos, o Leoflow remove o gargalo de processamento do motor central e delega a execução de forma nativa para o Google Kubernetes Engine (GKE) através do modelo \"pod-per-task\"."
+    },
+    {
+      "id": "dfc26-e9",
+      "start": 675,
+      "end": 735,
+      "title": "Confiabilidade antes da execução: a alucinação começa na instrução",
+      "track": "seguranca",
+      "room": "Auditório",
+      "sp": [
+        "p14"
+      ],
+      "desc": "Uma instrução para um modelo é uma mudança em produção — e boa parte da exposição a alucinação é projetada dentro dela: certeza forçada, ausência de abstenção, evidência não delimitada, ferramentas sem limite, contrato de saída inexistente. A palestra traz mais de 26 anos de engenharia de confiabilidade (SLOs, error budgets, degradação segura) para dentro do prompt, usando um caso real e open-source: o PQA (Prompt Quality Analyzer, MIT), que pontua instruções em oito dimensões, expõe risco de alucinação em três camadas, gera uma versão endurecida e falha o pipeline de CI quando um prompt regride. Regras determinísticas fazem o trabalho pesado sem chave de API; o Gemini entra como juiz semântico, não como oráculo.\n\nDuração: 50 min + 5. Roteiro: (1) por que o prompt é uma mudança em produção, 8 min; (2) as oito dimensões e os perfis por tarefa — coding, RAG, agente, extração, 10 min; (3) risco em três camadas: perigo explícito, exposição contextual, controles protetores, 10 min; (4) demo ao vivo com Gemini: um prompt de agente sai de 37/risco alto para 100/risco baixo sem mudar o modelo, 12 min; (5) gate de CI com benchmark versionado e as três decisões de arquitetura — determinístico primeiro, juiz em background, prompt tratado como entrada não confiável, 8 min; (6) fechamento, 2 min. O público sai com um modelo mental que vale para qualquer LLM e um repositório em PT-BR para clonar."
+    },
+    {
+      "id": "dfc26-f9",
+      "start": 675,
+      "end": 735,
+      "title": "Deploy Serverless de Angular SSR: Escalabilidade Automática com Google Cloud Run e AWS Lambda",
+      "track": "web",
+      "room": "Auditório",
+      "sp": [
+        "p19"
+      ],
+      "desc": "O Server-Side Rendering (SSR) transformou a entrega de aplicações Angular, trazendo ganhos essenciais de performance (LCP) e SEO. No entanto, sob a ótica de DevOps e infraestrutura, a transição do deploy de simples arquivos estáticos (Client-Side Rendering) para a manutenção de um processo Node.js ativo traz novos desafios operacionais de escalabilidade, custos e monitoramento.\n\nNesta sessão, exploraremos como as arquiteturas Serverless resolvem o problema de hospedagem e orquestração do Angular SSR na nuvem. Abordaremos na prática o empacotamento da aplicação e o deploy automatizado utilizando Google Cloud Run e AWS Lambda. Discutiremos o desenho de pipelines de CI/CD eficientes para essa arquitetura, técnicas de conteinerização otimizadas para Node, e estratégias diretas para mitigar o impacto de cold starts, garantindo que a aplicação escale de zero a milhares de requisições de forma elástica, sem a sobrecarga de gerenciar servidores dedicados."
+    },
+    {
+      "id": "dfc26-g9",
+      "start": 675,
+      "end": 705,
+      "title": "Performance sustentável: como trabalhar a favor do seu cérebro, e não contra ele",
+      "track": "carreira",
+      "room": "Auditório",
+      "sp": [
+        "p27"
+      ],
+      "desc": "Em um mercado em que novas tecnologias surgem todos os dias nós profissionais precisamos aprender continuamente, lidar com múltiplas demandas e manter alta capacidade de adaptação. Mas até onde podemos acelerar sem comprometer nossa própria performance?\n\nNesta palestra, a proposta será explorar como os princípios da neurociência podem ajudar profissionais de tecnologia a compreender melhor atenção, carga cognitiva, tomada de decisão, energia e recuperação para transformar esse conhecimento em estratégias práticas para trabalhar melhor.\n\nA proposta é desconstruir a ideia de que produtividade significa estar ocupado o tempo todo e apresentar o conceito de performance sustentável. Porque alta performance não deve ser uma corrida de velocidade, deve ser sobre capacidade de sustentação."
+    },
+    {
+      "id": "dfc26-h9",
+      "start": 675,
+      "end": 765,
+      "title": "Do Notebook à Nuvem: Primeiros Passos para Rodar Modelos Keras de Monitoramento de Satélite no Google Cloud",
+      "track": "workshops",
+      "room": "Workshops",
+      "sp": [
+        "p35"
+      ],
+      "desc": "Cansado de ver seu computador travar ao processar imagens pesadas de satélite? Neste workshop prático, vamos mostrar como dar os primeiros passos para tirar seus modelos de IA do ambiente local e levá-los para o Google Cloud. O foco é a transição: você aprenderá como organizar seus dados no Cloud Storage, como \"empacotar\" seu código com Docker para que ele rode em qualquer lugar e como escolher a máquina ideal (GPUs NVIDIA L4) sem gastar uma fortuna, usando as Spot VMs. É o guia definitivo para quem quer sair do notebook e começar a automatizar o monitoramento ambiental de forma profissional, simples e econômica."
+    },
+    {
+      "id": "dfc26-g10",
+      "start": 705,
+      "end": 735,
+      "title": "Bug no roteiro: ainda não decidi o que quero ser quando crescer (e já passei dos 30+)",
+      "track": "carreira",
+      "room": "Auditório",
+      "sp": [
+        "p28"
+      ],
+      "desc": "Depois de trocar a publicidade pela tecnologia, ouvi a pergunta que toda pessoa em transição de carreira enfrenta: \"tá, mas qual é o seu caminho de verdade?\". A resposta nunca veio — porque eu simplesmente não escolhi. Hoje concilio QA e roteiro, tecnologia e audiovisual, e usa essa experiência para questionar a ideia de que transição de carreira significa encontrar um caminho definitivo. Neste bate-papo, elu compartilho os bastidores reais de viver entre duas áreas — o que funciona, o que dá trabalho, e por que \"ainda não decidir\" pode ser uma escolha tão válida quanto qualquer outra."
+    },
+    {
+      "id": "dfc26-c11",
+      "start": 735,
+      "end": 795,
+      "title": "Do Zero ao Gemma Customizado: Desvendando SLMs com Keras, JAX e Unsloth",
+      "track": "ia",
+      "room": "Auditório",
+      "sp": [
+        "p6"
+      ],
+      "desc": "O avanço acelerado da Inteligência Artificial Generativa trouxe consigo um desafio crucial: nem todo problema requer um modelo gigante de centenas de bilhões de parâmetros com alto custo de infraestrutura e latência. É aqui que entram os SLMs (Small Language Models) e a família Gemma, os modelos abertos de última geração da Google.\n\nNesta sessão, você terá uma visão clara sobre o que torna esses modelos compactos tão eficientes, descobrindo como rodá-los com baixo consumo de recursos e por que eles são ideais para soluções corporativas e acadêmicas. Em seguida, daremos um rumo técnico para quem quer ir além do prompting: exploraremos como realizar customização e fine-tuning prático utilizando ferramentas do ecossistema moderno como Keras 3 e JAX (para portabilidade e alto desempenho multiplataforma) e Unsloth (para otimização extrema de memória e velocidade com LoRA/QLoRA). Ao final, você entenderá o fluxo completo para adaptar o Gemma ao seu domínio de negócio com economia de computação e máxima precisão."
+    },
+    {
+      "id": "dfc26-d11",
+      "start": 735,
+      "end": 765,
+      "title": "Observabilidade na Prática: Monitorando Aplicações com o Google Cloud Operations Suite",
+      "track": "cloud",
+      "room": "Auditório",
+      "sp": [
+        "p12"
+      ],
+      "desc": "Nesta palestra, vou apresentar na prática como estruturar observabilidade em aplicações modernas usando o Google Cloud Operations Suite, cobrindo os três pilares (logs, métricas e traces) através do Cloud Logging, Cloud Monitoring e Cloud Trace, com exemplos práticos de dashboards, alertas e rastreamento distribuído, além de dicas de como correlacionar esses dados para reduzir o tempo de resolução de problemas e antecipar falhas antes que impactem o usuário final. Duração estimada: 40 minutos + 10 de dúvidas, com formato prático e telas no GCP"
+    },
+    {
+      "id": "dfc26-f11",
+      "start": 735,
+      "end": 765,
+      "title": "Firebase de raiz: do SQL à modelagem documental",
+      "track": "web",
+      "room": "Auditório",
+      "sp": [
+        "p20"
+      ],
+      "desc": "Firebase torna muito fácil colocar uma aplicação para funcionar. Mas o que acontece quando levamos para o Firestore a mesma forma de pensar que usamos em bancos relacionais?\n\nNesta palestra, parto da experiência prática com aplicações em produção para explorar a transição do modelo relacional para a modelagem documental no Firebase. A partir de problemas e decisões reais, vamos passar por documentos e coleções, modelagem orientada aos padrões de acesso, denormalização e duplicação de dados, consultas e índices, custo de leituras e os trade-offs entre desempenho, consistência e simplicidade.\n\nA proposta não é abandonar o que aprendemos com SQL, mas entender o que muda quando começamos a pensar em documentos. Ao final, você terá novas ferramentas para tomar decisões de modelagem no Firestore e entender como a estrutura dos dados impacta o comportamento, o custo e a evolução de uma aplicação real."
+    },
+    {
+      "id": "dfc26-g11",
+      "start": 735,
+      "end": 765,
+      "title": "O primeiro projeto não precisa ser perfeito: ele só precisa começar",
+      "track": "carreira",
+      "room": "Auditório",
+      "sp": [
+        "p21"
+      ],
+      "desc": "Nesta palestra, Eryk compartilha um pouco de sua trajetória, os desafios enfrentados ao longo da carreira e a importância de transformar ideias em projetos reais, mostrando que não é necessário dominar tudo ou esperar pelo momento perfeito para começar."
+    },
+    {
+      "id": "dfc26-e12",
+      "start": 765,
+      "end": 795,
+      "title": "Seu código não é o único alvo: protegendo aplicações através da identidade",
+      "track": "seguranca",
+      "room": "Auditório",
+      "sp": [
+        "p16"
+      ],
+      "desc": "Uma aplicação pode ter um código seguro e, ainda assim, estar vulnerável quando identidades, sessões e permissões não são protegidas adequadamente.\nNesta palestra, vamos explorar como a identidade se tornou uma das principais fronteiras de segurança das aplicações modernas, conectando desenvolvimento de software, IAM (Identity and Access Management) e cibersegurança. Da autenticação à autorização, passando por sessões, tokens, OAuth/OIDC e MFA, vamos entender como falhas na gestão de identidades podem abrir caminhos para acessos indevidos e comprometer sistemas e dados.\n\nTambém vamos além dos usuários: APIs, contas de serviço e secrets fazem parte da superfície de ataque e precisam ser tratados com o mesmo rigor aplicado ao código.\n\nUma conversa prática sobre como pensar segurança para além das linhas de código, compreender os riscos associados à identidade e desenvolver aplicações mais seguras desde a sua concepção."
+    },
+    {
+      "id": "dfc26-d12",
+      "start": 765,
+      "end": 795,
+      "title": "A Nova Era do Agtech - Empreendendo na Fronteira de Visão Computacional",
+      "track": "web",
+      "room": "Auditório",
+      "sp": [
+        "p39",
+        "p40"
+      ],
+      "desc": "Apresenta a trajetória da WiMilk, agtech brasileira de pecuária leiteira, e as principais decisões técnicas para levar visão computacional a produção em ambientes reais: dados, anotação, avaliação, computação na borda e custos. Também mostra como esses trade-offs mudam ao empreender em agtech com recursos limitados."
+    },
+    {
+      "id": "dfc26-c13",
+      "start": 795,
+      "end": 855,
+      "title": "Almoço",
+      "track": "geral",
+      "room": "Food trucks",
+      "sp": [],
+      "desc": "Programação provisória. Horário, local e conteúdo sujeitos a alteração."
+    },
+    {
+      "id": "dfc26-d19",
+      "start": 855,
+      "end": 885,
+      "title": "Seu modelo sabe enxergar? O problema escondido dos modelos multimodais na saúde",
+      "track": "cloud",
+      "room": "Auditório",
+      "sp": [
+        "p11"
+      ],
+      "desc": "Vamos explorar um comportamento surpreendente dos modelos multimodais aplicados à saúde: mesmo recebendo imagens, eles podem depender muito mais do texto do que imaginamos. A partir de alguns papers, veremos como informações textuais podem dominar ou até contradizer evidências visuais, passando por modality dominance, fusão multimodal, visual grounding e testes de ablação. Por fim, discutiremos como avaliar se um modelo realmente aprendeu a interpretar uma imagem ou apenas encontrou um atalho para chegar à resposta."
+    },
+    {
+      "id": "dfc26-g12",
+      "start": 855,
+      "end": 885,
+      "title": "Manual de Sobrevivência às Lideranças Tóxicas",
+      "track": "carreira",
+      "room": "Auditório",
+      "sp": [
+        "p30"
+      ],
+      "desc": "Palestra focada em ajudar profissionais de tecnologia a identificar comportamentos tóxicos na liderança, compreender seus impactos na saúde e na carreira, desenvolver estratégias de proteção profissional, estabelecer limites saudáveis e fortalecer a comunicação e o posicionamento diante de ambientes difíceis."
+    },
+    {
+      "id": "dfc26-h12",
+      "start": 855,
+      "end": 885,
+      "title": "Da idéia ao protótipo: criando interfaces web com Google Stitch em tempo recorde",
+      "track": "workshops",
+      "room": "Workshops",
+      "sp": [
+        "p37"
+      ],
+      "desc": "Quanto tempo existe entre uma ideia e a primeira interface que realmente conseguimos colocar na frente de alguém para validar?\n\nNesta palestra, vou mostrar na prática como utilizar o Google Stitch e Inteligência Artificial para acelerar a prototipação de sistemas web, transformando requisitos, referências e ideias em interfaces que podem ser avaliadas e refinadas rapidamente.\n\nA proposta vai além de simplesmente gerar uma tela por prompt. Vamos percorrer um fluxo de prototipação, passando pela definição do problema, estruturação do prompt, geração da primeira interface, análise de UX/UI, iteração e refinamento do protótipo.\n\nTambém vamos discutir onde a IA realmente economiza tempo e onde ela ainda precisa da decisão humana: consistência visual, experiência do usuário, requisitos de negócio, acessibilidade e avaliação crítica do que foi gerado.\n\nO objetivo é mostrar como designers, desenvolvedores, profissionais de produto e empreendedores podem reduzir drasticamente o tempo entre ideia → interface → validação, usando IA como ferramenta de prototipação sem abrir mão das decisões de produto e UX."
+    },
+    {
+      "id": "dfc26-ba32405f376f981c",
+      "start": 855,
+      "end": 885,
+      "title": "Como saber se seus agentes de IA funcionam?",
+      "track": "ia",
+      "room": "Auditório",
+      "sp": [
+        "p41"
+      ],
+      "desc": "E se seu agente de IA afirmasse ter concluído uma tarefa, mas nada tivesse acontecido? À medida que os agentes de IA se tornam mais autônomos, capazes de utilizar ferramentas, tomar decisões e colaborar entre si, avaliar apenas a resposta final deixa de ser suficiente. Nesta palestra, vamos explorar como avaliar sistemas multiagentes (MAS) baseados em LLMs, considerando não apenas o resultado final, mas também a trajetória de execução, as mudanças no estado do ambiente e o comportamento de cada agente. Abordaremos benchmarks, frameworks de avaliação e métricas que permitem analisar diferentes dimensões desses sistemas, como qualidade, eficiência, robustez e colaboração. Também discutiremos falhas recorrentes, boas práticas e os principais desafios dessa área. Ao final, você terá uma visão prática de como estruturar a avaliação de sistemas multiagentes e verificar se eles cumprem os objetivos para os quais foram projetados."
+    },
+    {
+      "id": "dfc26-e17",
+      "start": 855,
+      "end": 885,
+      "title": "Do Caos ao Churrasco Perfeito: Dominando CI/CD",
+      "track": "seguranca",
+      "room": "Auditório",
+      "sp": [
+        "p17"
+      ],
+      "desc": "Já tentou organizar um churrasco onde cada pessoa prepara uma coisa, ninguém combina nada e, no final, ninguém sabe se vai sair picanha ou incêndio? Desenvolver e entregar software sem um bom processo de CI/CD pode ser mais ou menos assim.\n\nNesta palestra, vamos usar a analogia de um churrasco para entender, de forma prática e descontraída, como construir pipelines mais confiáveis e eficientes. Vamos passar por estratégias de Git, commits atômicos, Conventional Commits, versionamento semântico, pirâmide de testes, análise de segurança, geração de artefatos, Continuous Delivery e Deployment, além de estratégias como Blue-Green e Canary.\n\nPara fechar, veremos como cache, paralelização, imagens customizadas e boas práticas podem acelerar pipelines sem transformar a esteira em um \"Frankenstein\".\n\nA ideia é sair da palestra entendendo não apenas como automatizar uma entrega, mas como construir um processo capaz de entregar software de forma consistente, segura e contínua."
+    },
+    {
+      "id": "dfc26-f14",
+      "start": 855,
+      "end": 885,
+      "title": "Tecnologia na Agricultura - ISOBUS",
+      "track": "web",
+      "room": "Auditório",
+      "sp": [
+        "p23"
+      ],
+      "desc": "A agricultura moderna está cada vez mais conectada a software, eletrônica e automação. Nesta palestra, vamos acompanhar a evolução da tecnologia no campo até o surgimento do ISOBUS, padrão que permite a comunicação entre tratores, implementos e sistemas de diferentes fabricantes.\n\nDe forma didática, serão apresentados conceitos como Implements, ECU, Universal Terminal (UT/VT) e Task Controller, mostrando como esses componentes trabalham juntos para viabilizar agricultura de precisão, automação, controle de seções, taxa variável e troca de dados em campo.\n\nAo final, uma demonstração prática mostrará como essa comunicação acontece no mundo real, conectando máquinas, software e operações agrícolas."
+    },
+    {
+      "id": "dfc26-d14",
+      "start": 885,
+      "end": 945,
+      "title": "Antigravity & Vibe Coding: Redefinindo o Papel do Desenvolvedor com IA",
+      "track": "cloud",
+      "room": "Auditório",
+      "sp": [
+        "p13"
+      ],
+      "desc": "O conceito de vibe coding vai muito além do simples auto-complete: trata-se de orquestrar agentes inteligentes para transformar intenção diretamente em software funcional. Usando a plataforma Antigravity como catalisador, vamos demonstrar como navegar arquiteturas complexas, automatizar o trabalho pesado de código e manter o foco na visão do produto, mostrando como a rotina do desenvolvedor moderno se torna mais criativa, rápida e divertida."
+    },
+    {
+      "id": "dfc26-g14",
+      "start": 885,
+      "end": 915,
+      "title": "Você Está Indo Rápido. Mas Ainda Entende Para Onde?",
+      "track": "carreira",
+      "room": "Auditório",
+      "sp": [
+        "p33"
+      ],
+      "desc": "A adoção acelerada de IA gerou entregas mais rápidas do que nunca, mas muitos times estão acumulando dívida cognitiva e dívida de intenção pelo caminho. Deixamos de entender nossos próprios sistemas. Ninguém sabe mais quem sabe o quê. As decisões ficam cada vez menos rastreáveis, e o porquê de cada feature some junto com quem saiu. Vamos conversar sobre esses problemas e o que equipes reais podem fazer a respeito."
+    },
+    {
+      "id": "dfc26-e14",
+      "start": 885,
+      "end": 945,
+      "title": "Lições aprendidas do SRE para GenAI",
+      "track": "ia",
+      "room": "Auditório",
+      "sp": [
+        "p7"
+      ],
+      "desc": "O que acontece quando o banco de dados da sua GenAI sofre \"desvio de dados\" (data drift) e o seu agente começa a recomendar batatas orgânicas para um cliente de tecnologia?\n\nOs health checks tradicionais de SRE retornam HTTP 200 OK — o sistema parece saudável, mas a experiência do usuário está completamente quebrada.\nNesta palestra, vamos abordar exatamente esse desafio. Faremos uma demonstração de Engenharia de Caos: simularemos um desvio semântico de dados no Firestore e veremos como um Guardrail Agent detecta e mitiga a anomalia silenciosamente, enquanto exportamos LLM native metrics via OpenTelemetry direto para o Google Cloud Monitoring para disparar alertas em tempo real."
+    },
+    {
+      "id": "dfc26-c16",
+      "start": 885,
+      "end": 945,
+      "title": "Se o agente pode agir, ele também pode errar: segurança em sistemas com IA",
+      "track": "seguranca",
+      "room": "Local a confirmar",
+      "sp": [
+        "p15"
+      ],
+      "desc": "Agentes de IA já não estão apenas respondendo perguntas. Eles acessam dados, utilizam ferramentas, tomam decisões e executam ações em nome de usuários e sistemas. Mas o que acontece quando esse agente entende algo errado, recebe uma instrução maliciosa ou possui mais acesso do que deveria?\n\nNesta palestra, vamos explorar como a inteligência artificial está mudando a superfície de ataque das aplicações e quais novos riscos surgem quando entregamos poder de ação a um agente. A ideia é entender onde a segurança pode falhar, quais cuidados precisam mudar e por que proteger sistemas com IA exige muito mais do que apenas escrever um bom prompt."
+    },
+    {
+      "id": "dfc26-f15",
+      "start": 885,
+      "end": 945,
+      "title": "Turbine seus testes de Android usando Journeys: Como identificar rapidamente falhas de apps na era da IA",
+      "track": "web",
+      "room": "Auditório",
+      "sp": [
+        "p22"
+      ],
+      "desc": "Já pensou em escrever testes rapidamente sem depender de linguagens de programação? Nesta apresentação, você verá como isso é possível.\n\nNesta apresentação, será explicada a importância dos testes de software, mesmo na era da IA. Também será explorada a evolução dos testes de software no ambiente Android e a revolução que houve com a chegada dos sistemas agênticos e do Journey para Android.\n\nO Journey para Android é uma ferramenta para criar testes automatizados de apps no emulador Android, em linguagem natural, com o uso de agentes de IA, diferente dos frameworks de testes tradicionais, como JUnit, Espresso ou Appium, até então usados para criar testes de apps. Trata-se de uma ferramenta poderosa e sem igual, lançada no ano passado, que potencializa os testes no ambiente de desenvolvimento Android."
+    },
+    {
+      "id": "dfc26-h15",
+      "start": 885,
+      "end": 945,
+      "title": "Criando Sistemas Multi Agente no Google Cloud",
+      "track": "workshops",
+      "room": "Workshops",
+      "sp": [
+        "p36"
+      ],
+      "desc": "Neste workshop, os participantes aprenderão a desenvolver um sistema multiagente no Google Cloud, desde o código até o deploy da solução pronta em containers do Google Cloud Run."
+    },
+    {
+      "id": "dfc26-f20",
+      "start": 915,
+      "end": 945,
+      "title": "Ninguém Vai Gerenciar Sua Carreira Por Você: Autorresponsabilidade na Prática",
+      "track": "carreira",
+      "room": "Auditório",
+      "sp": [
+        "p43"
+      ],
+      "desc": "A partir da minha trajetória — desde a graduação em Inteligência Artificial na UFG e a pesquisa no CEIA até as experiências no mercado, o empreendedorismo e a conquista da minha vaga no iFood —, vou discutir o papel da autorresponsabilidade na construção de carreira em tecnologia. Como podemos de forma prática assumir o protagonismo das próprias escolhas, lidar com gatilhos como a síndrome do impostor e transformar desafios de representatividade e vivências de mulheres na área em alavancas reais de crescimento."
+    },
+    {
+      "id": "dfc26-h14",
+      "start": 945,
+      "end": 975,
+      "title": "Você sabe explicar o que faz? Comunicação como competência estratégica para profissionais de TI",
+      "track": "workshops",
+      "room": "Workshops",
+      "sp": [
+        "p31"
+      ],
+      "desc": "Profissionais de tecnologia não precisam apenas dominar ferramentas e linguagens: precisam comunicar problemas, soluções e impactos. Neste workshop, os participantes aprenderão, de forma prática e interativa, a traduzir conceitos técnicos para diferentes públicos, conectar tecnologia às necessidades do negócio e apresentar suas soluções com clareza. Por meio de exercícios de storytelling, adaptação de linguagem e pitch, o workshop mostrará como a comunicação pode potencializar colaboração, inovação e geração de valor em TI."
+    },
+    {
+      "id": "dfc26-d16",
+      "start": 945,
+      "end": 1005,
+      "title": "Gêmeo Digital: Treinando uma IA com Minha Própria Personalidade",
+      "track": "cloud",
+      "room": "Auditório",
+      "sp": [
+        "p10"
+      ],
+      "desc": "Já imaginou ter uma IA que responde mensagens com seu exato tom de voz, gírias e jeito de falar? Nesta palestra, vamos explorar na prática como transformar conversas do WhatsApp em uma IA personalizada. Vou comparar diferentes abordagens (desde RAG e engenharia de contexto até o Fine-Tuning), mostrando as vantagens, limitações e custos de cada técnica para criar um assistente que realmente parece você."
+    },
+    {
+      "id": "dfc26-f19",
+      "start": 945,
+      "end": 975,
+      "title": "Da spec ao agente: engenharia de software na era dos coding agents",
+      "track": "ia",
+      "room": "Auditório",
+      "sp": [
+        "p42"
+      ],
+      "desc": "Agentes de programação já conseguem explorar repositórios, executar comandos, modificar código, rodar testes e iterar sobre seus próprios erros. Mas delegar mais implementação à IA não elimina a engenharia de software muda onde"
+    },
+    {
+      "id": "dfc26-g15",
+      "start": 945,
+      "end": 975,
+      "title": "E se a gente parasse de construir e começasse a validar?",
+      "track": "web",
+      "room": "Auditório",
+      "sp": [
+        "p34"
+      ],
+      "desc": "Em tecnologia, é comum transformar uma ideia em código antes de descobrir se ela realmente resolve um problema relevante. Nesta palestra, vamos discutir como validar problemas, hipóteses e soluções antes de investir tempo e recursos em desenvolvimento.\nA partir de exemplos práticos, serão apresentadas formas simples de conversar com usuários, investigar como eles resolvem um problema hoje, testar hipóteses e escolher experimentos de baixo custo antes de construir um produto.\nA proposta é mostrar que validação não significa deixar de construir, mas aprender primeiro o suficiente para construir aquilo que realmente faz sentido"
+    },
+    {
+      "id": "dfc26-f12",
+      "start": 945,
+      "end": 975,
+      "title": "A tela é só a ponta do iceberg - Como transformar processos complexos em experiências simples",
+      "track": "carreira",
+      "room": "Auditório",
+      "sp": [
+        "p29"
+      ],
+      "desc": "Uma interface complexa nem sempre é resultado de um problema de design. Muitas vezes, ela é apenas o reflexo de processos, regras de negócio, exceções e decisões que existem por trás dela.\nNesta palestra, vamos sair da tela e mergulhar nas camadas que sustentam produtos complexos: contexto, processos, regras, tecnologia e experiência. A partir de casos reais, vamos explorar como investigar a origem de um problema antes de partir para a solução e como transformar fluxos fragmentados em experiências mais simples, sem ignorar a complexidade que existe por trás do sistema.\nA proposta é mostrar uma forma de pensar que aproxima UX, Produto, Requisitos e Engenharia: antes de perguntar “como melhorar essa tela?”, aprender a perguntar “o que está tornando essa experiência complexa?”"
+    },
+    {
+      "id": "dfc26-e19",
+      "start": 945,
+      "end": 975,
+      "title": "Hackeando o transporte público: como encontrei uma falha no Metrô de São Paulo",
+      "track": "seguranca",
+      "room": "Auditório",
+      "sp": [
+        "p18"
+      ],
+      "desc": "Nesta palestra, vou contar a história real de como, a partir de uma curiosidade técnica, acabei descobrindo uma falha de segurança relacionada ao sistema de transporte público de São Paulo.\n\nAo longo de aproximadamente 30 minutos, vou mostrar como conduzi a investigação, quais sinais chamaram minha atenção, como analisei o comportamento do sistema e como uma vulnerabilidade aparentemente simples poderia gerar um impacto relevante em um serviço utilizado diariamente por milhões de pessoas.\n\nAlém da parte técnica, a palestra aborda os limites entre pesquisa de segurança e abuso, responsible disclosure, análise de risco e, principalmente, quais decisões de arquitetura e desenvolvimento poderiam ter evitado o problema.\n\nTópicos principais: segurança de APIs, autenticação e autorização, análise de comportamento de sistemas, threat modeling, exploração responsável, impacto de vulnerabilidades em sistemas de grande escala e boas práticas para desenvolvedores."
+    },
+    {
+      "id": "dfc26-818512a8681d320d",
+      "start": 975,
+      "end": 1005,
+      "title": "Se a IA Programa, Quem Define o que Está Certo?",
+      "track": "seguranca",
+      "room": "Auditório",
+      "sp": [
+        "p44"
+      ],
+      "desc": "Com a evolução dos agentes de IA, a capacidade de produzir código já não é o principal diferencial de um desenvolvedor. Mas o que acontece quando automatizamos a implementação sem compreender suficientemente o problema? Nesta palestra, discutiremos como a Engenharia de Requisitos, a especificação de comportamentos e a validação de soluções ganham novas dimensões no desenvolvimento assistido por IA. A partir de experiências no mercado e na educação tecnológica, exploraremos um desafio que ultrapassa o domínio das ferramentas: formar desenvolvedores capazes de questionar decisões, identificar inconsistências e exercer julgamento técnico sobre aquilo que a IA produz."
+    },
+    {
+      "id": "dfc26-f16",
+      "start": 975,
+      "end": 1005,
+      "title": "Como usamos a programação da indústria na robótica educacional",
+      "track": "web",
+      "room": "Auditório",
+      "sp": [
+        "p45",
+        "p46",
+        "p47"
+      ],
+      "desc": "Matheus, Eduardo e Calebe mostram como a equipe usa a programação da indústria na robótica educacional."
+    },
+    {
+      "id": "dfc26-g16",
+      "start": 975,
+      "end": 1005,
+      "title": "Conquistando o Mercado Global de Tecnologia",
+      "track": "carreira",
+      "room": "Auditório",
+      "sp": [
+        "p32"
+      ],
+      "desc": "O mercado global de tecnologia está mais acessível do que nunca — mas ser um bom desenvolvedor nem sempre é suficiente para ser encontrado por empresas e recrutadores fora do seu mercado local.\n\nQuando buscamos oportunidades internacionais, nossa presença online passa a fazer parte do nosso perfil profissional. O LinkedIn conta nossa história, o GitHub mostra evidências do que somos capazes de construir, e conteúdos técnicos, open source e participação em comunidades ajudam a construir credibilidade.\n\nNesta palestra, vamos explorar como desenvolvedores podem construir intencionalmente sua visibilidade para o mercado internacional. Vamos falar sobre posicionamento no LinkedIn, como transformar o GitHub em um portfólio técnico relevante, como comunicar impacto e experiência profissional, como construir credibilidade através de conteúdo e open source e como traduzir uma experiência profissional local para um contexto que faça sentido para empresas e recrutadores de outros países.\n\nA ideia não é se tornar um influencer ou criar uma \"marca pessoal\" artificial. É fazer com que as habilidades, experiências e projetos que você já possui sejam mais fáceis de encontrar, entender e valorizar pelas pessoas certas.\n\nVocê não precisa já ter um emprego internacional para começar a construir uma carreira internacional."
+    },
+    {
+      "id": "dfc26-h19",
+      "start": 975,
+      "end": 1035,
+      "title": "IA no seu dispositivo: rodando modelos localmente com LiteRT",
+      "track": "workshops",
+      "room": "Workshops",
+      "sp": [
+        "p38"
+      ],
+      "desc": "Neste workshop prático, vamos explorar como executar modelos de Inteligência Artificial diretamente em dispositivos utilizando o LiteRT. Os participantes entenderão a diferença entre treinamento e inferência, os principais benefícios da IA on-device e como um modelo pode realizar previsões localmente, sem depender constantemente de uma conexão com a nuvem.\n\nAo longo da atividade, vamos conhecer o processo de preparação de um modelo e realizar, na prática, sua execução em uma aplicação. Também serão abordados conceitos como latência, privacidade, funcionamento offline e as limitações de recursos dos dispositivos. Ao final, os participantes terão uma visão prática de como levar modelos de IA para aplicações reais executadas diretamente no dispositivo."
+    },
+    {
+      "id": "dfc26-c15",
+      "start": 975,
+      "end": 1005,
+      "title": "YOLO Agents - Só se vive uma vez!",
+      "track": "ia",
+      "room": "Auditório",
+      "sp": [
+        "p8"
+      ],
+      "desc": "A palestra apresentará, de forma acessível e prática, as principais diferenças entre chatbots tradicionais e agentes de inteligência artificial. Enquanto chatbots são normalmente voltados à interação e à geração de respostas, agentes podem planejar tarefas, tomar decisões, utilizar ferramentas, consultar diferentes fontes de dados e executar ações com maior grau de autonomia.\n\nAo longo da apresentação, serão discutidas as vantagens dessas tecnologias, seus principais casos de uso e os critérios para decidir quando um chatbot é suficiente e quando uma arquitetura baseada em agentes pode gerar mais valor. Também serão abordados os riscos envolvidos na adoção de sistemas de IA generativa, como alucinações, exposição de informações sensíveis, injeção de prompts, uso inadequado de ferramentas, autonomia excessiva, consumo descontrolado de recursos e execução de ações sem a supervisão necessária.\n\nA discussão de segurança será relacionada às recomendações do OWASP Top 10 para aplicações com LLMs e sistemas de IA agêntica, destacando práticas como controle de permissões, princípio do menor privilégio, validação de entradas e saídas, monitoramento e aprovação humana para ações críticas.\n\nDuração estimada: 20 a 25 minutos.\n\nTópicos previstos:\n\nO que são chatbots e agentes de IA;\nPrincipais diferenças entre interação, planejamento e execução;\nComponentes de um agente: modelo, memória, ferramentas, dados e objetivos;\nBenefícios e casos de uso em empresas e universidades;\nQuando utilizar um chatbot e quando utilizar agentes;\nLimitações e riscos da autonomia;\nPrincipais vulnerabilidades apontadas pelo OWASP;\nBoas práticas para desenvolver e utilizar agentes de maneira segura;\nConsiderações finais sobre inovação, responsabilidade e supervisão humana.\n\nO objetivo é oferecer ao público uma visão clara e crítica dessas tecnologias, demonstrando não apenas seu potencial, mas também os cuidados necessários para que sejam aplicadas de forma segura, responsável e alinhada a objetivos reais."
+    },
+    {
+      "id": "dfc26-c18",
+      "start": 1005,
+      "end": 1035,
+      "title": "Coffee Break & Networking",
+      "track": "geral",
+      "room": "Lanche",
+      "sp": [],
+      "desc": "Programação provisória. Horário, local e conteúdo sujeitos a alteração."
+    },
+    {
+      "id": "dfc26-f17",
+      "start": 1035,
+      "end": 1095,
+      "title": "As armadilhas da IA na criação de telas sem o olhar de UX Design",
+      "track": "geral",
+      "room": "Auditório",
+      "sp": [
+        "p25"
+      ],
+      "desc": "A IA generativa permite criar telas e fluxos em segundos. Esta palestra analisa como interfaces geradas por IA podem produzir mensagens de erro frias, avisos alarmantes e confirmações vagas. Vanessa mostra como profissionais de UX e desenvolvimento podem colaborar e criar prompts para fluxos de exceção, com foco em produtos acessíveis, humanos e eficientes.",
+      "keynote": true
+    },
+    {
+      "id": "dfc26-c23",
+      "start": 1095,
+      "end": 1110,
+      "title": "Encerramento",
+      "track": "geral",
+      "room": "Auditório",
+      "sp": [],
+      "desc": "Programação provisória. Horário, local e conteúdo sujeitos a alteração."
+    }
+  ],
+  "speakers": {
+    "p3": {
+      "name": "Mikaeri Ohana",
+      "role": "Developer Relations Engineer no Google",
+      "bio": "Mikaeri Ohana é Developer Relations Engineer no Google Cloud, focada em impulsionar o ecossistema de desenvolvimento e a conexão com pessoas desenvolvedoras na América Latina. Com profunda experiência em engenharia de dados e IA, ela atua na linha de frente da estratégia de DevRel: unindo engenharia de produto, criação de arquiteturas de referência e conexão pela comunidade. Reconhecida por sua habilidade em traduzir pesquisa avançada em impacto real, detém os títulos de Linkedin Top Voice, GDE e Microsoft MVP. Além de sua forte atuação acadêmica pela Unicamp, lidera programas de educação e letramento técnico que formam a próxima geração de talentos, como o Explica Mi e a Escola Tesseract.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/mikaeriohana"
+        }
+      ]
+    },
+    "p4": {
+      "name": "Alexandre Uehara",
+      "role": "Palestrante e Conselheiro em Inovação, Professor de MBA na FIAP e Analista do Shark Tank Brasil",
+      "bio": "Ale Uehara é palestrante e conselheiro em inovação corporativa, com mais de 25 anos ajudando grandes empresas e startups a navegarem na transformação digital e no futuro dos negócios. Ex-membro do Comitê Executivo da Febraban, professor do MBA e da Pós Tech da FIAP em Gestão de Inovação e IA para Inovação e Transformação Digital, e Diretor do Founder Institute Brazil — a maior aceleradora de startups pré-seed do mundo. Reconhecido como Top3 e Top10 Mentor do Startup Awards (2022-2024), investidor de startups e curador de eventos da ABFintechs, Ale conecta líderes e organizações às tendências globais de inovação, atuando também como analista do Shark Tank Brasil e embaixador da SingularityU São Paulo Chapter.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/aleuehara/"
+        }
+      ]
+    },
+    "p5": {
+      "name": "Pedro Lara",
+      "role": "Cientista de Dados Sênior em IA na IBM e Google Developer Expert em Cloud AI",
+      "bio": "Pedro Lara é Cientista de Dados Sênior em IA na IBM e Google Developer Expert em Cloud AI, com mais de oito anos de experiência em Engenharia de Software. É pós-graduando em Inteligência Artificial e Machine Learning pela Universidade do Texas em Austin. Fora da vida profissional, é cristão, casado e um viajante apaixonado que não vive sem matcha. Mais recentemente, assumiu seu título mais novo e favorito: pai da Clara.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/pedrohmlara/"
+        }
+      ]
+    },
+    "p6": {
+      "name": "Sandro Moreira",
+      "role": "Professor e Pesquisador",
+      "bio": "Professor e pesquisador com mais de 10 anos dedicados ao ensino de IA no ensino superior. Atua na intersecção entre pesquisa aplicada, governança e desenvolvimento de soluções orientadas a dados, além de ser mentor de IA do Google For Startups Accelerator e organizador de comunidade Google Developer Groups (GDG),",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/sandro-moreira"
+        }
+      ]
+    },
+    "p7": {
+      "name": "Alvaro David",
+      "role": "Software Engineer",
+      "bio": "Apaixonado por comunidades e compartilhamento de conhecimento, sempre procurando maneiras de facilitar a vida dos desenvolvedores. Adoro viajar e aprender sobre novas culturas, comida e música (gosto de rock e metal mas sempre é bom ouvir um pagode) e já fiquei viradas completas jogando videogames e assistindo animes.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/alvardev/"
+        }
+      ]
+    },
+    "p8": {
+      "name": "Leidiane Beatriz Passos Rodrigues",
+      "role": "CEO da Agilix, Pesquisadora na UFG e Tutora no AKCIT/CEIA.",
+      "bio": "Sou CEO da Agilix, empresa dedicada à pesquisa e ao desenvolvimento de soluções baseadas em dados e inteligência artificial para empresas e universidades. Também sou empresária e pesquisadora, atuo em projetos da Universidade Federal de Goiás e sou tutora de especialização no AKCIT/CEIA-UFG.\n\nMinha trajetória já foi reconhecida com o prêmio de Melhor Dissertação de Mestrado em Computação Aplicada à Saúde no SBCAS 2025, o prêmio de Melhor Trabalho de Pós-Graduação Lato Sensu no CONPEEX/UFG 2024 e o Prêmio CONSUNI/UFG de Pesquisadora Destaque em 2025.\n\nSou apaixonada por dados e por aproximar a ciência do mercado. Acredito que transformar pesquisa em soluções aplicáveis dentro das empresas faz uma enorme diferença na qualidade, na inovação e nos resultados dos produtos.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/leidiane-beatriz/"
+        }
+      ]
+    },
+    "p9": {
+      "name": "Alisson David",
+      "role": "Staff Engineer - Data & AI",
+      "bio": "​Alisson Rosa possui mais de 10 anos de experiência liderando projetos complexos de engenharia e arquitetura de dados em escala. Atualmente atua como Staff Data & AI Engineer, é fundador da DexaData e Google Developer Expert (GDE) em Cloud e AI. Especialista em Google Cloud Platform (GCP), BigQuery e orquestração de workflows e agentes de IA, dedica-se a desenhar plataformas de dados resilientes e soluções de inteligência artificial corporativa.",
+      "color": "var(--p-blue)",
+      "links": []
+    },
+    "p10": {
+      "name": "Arnaldo Gualberto",
+      "role": "Google Developer Expert em IA",
+      "bio": "Arnaldo Gualberto é Tech Lead de IA Generativa com doutorado em Deep Learning e 10 anos de experiência prática em IA e MLOps. Nos últimos 2 anos, vem trabalhando com Agentes de IA, onde colocou +70 agentes em produção que já faturaram +100 mil reais de forma autônoma. Também é reconhecido pelo Google como Developer Expert em IA desde 2018. Criou um curso em português sobre Redes Neurais na Udemy que tem mais de 3 mil alunos. Tem certificação de AWS Machine Learning nível Specialty com certificação anterior em Tensorflow Developer e Top Voice de Machine Learning no LinkedIn. No tempo livre, gosta de jogar tênis, futebol e assistir filmes.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/arnaldo-gualberto"
+        }
+      ]
+    },
+    "p11": {
+      "name": "Anderson Carlos Gomes Martins",
+      "role": "AI Researcher @ FDNA",
+      "bio": "Pesquisador e engenheiro de Machine Learning com atuação em visão computacional, modelos multimodais e IA aplicada à saúde. Possui experiência no desenvolvimento e avaliação de modelos médicos, incluindo sistemas de visão, LLMs e pesquisas sobre generalização e vieses em IA. Atualmente atua com pesquisa e desenvolvimento de modelos de visão computacional aplicados a doenças raras na FDNA.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/andcarlos/"
+        }
+      ]
+    },
+    "p12": {
+      "name": "Henrique Melo Alves Martins",
+      "role": "Senior Front-End Software Engineer no Itaú Unibanco",
+      "bio": "Desenvolvedor Front-End especializado em React, Next.js, TypeScript e Node.js, com atuação também em Flutter para aplicações offline-first. Tendo experiência em estilização, observabilidade, bancos de dados e cloud como GCP. Atua em ambientes ágeis e multidisciplinares, com foco em performance, acessibilidade e experiências de usuário orientadas a dados que geram valor real para o negócio.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/hmartins-dev/"
+        }
+      ]
+    },
+    "p13": {
+      "name": "Vitor Vieira",
+      "role": "Google",
+      "bio": "Biografia a confirmar.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/vieiravitor/"
+        }
+      ]
+    },
+    "p14": {
+      "name": "Joseph Alexandre",
+      "role": "Sócio-fundador e Líder Técnico na Perto Costa Tecnologias e Doutorando em IA/ML na University of the Cumberlands",
+      "bio": "Sócio-fundador e líder técnico da Perto Costa Tecnologias (IA aplicada, engenharia de confiabilidade e geoespacial, com trabalho em Goiás). 26+ anos na FedEx operando sistemas de missão crítica. Doutorando em IA/ML. Criador do PQA, analisador open-source de prompts com Gemini como juiz. Palestrante no GDG Bukavu 2026.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/joseph-alexandre-g-9422a0/"
+        }
+      ]
+    },
+    "p16": {
+      "name": "Igor Mateus França Diniz Lovi",
+      "role": "Analista de Segurança da Informação no Grupo Piracanjuba",
+      "bio": "Profissional de Segurança da Informação no Grupo Piracanjuba, com atuação em arquitetura de cibersegurança, detecção e resposta a incidentes, identidades e acessos privilegiados. Entusiasta de cibersegurança e tecnologia, acredito que segurança não precisa ser complicada, tenho como propósito torná-la mais acessível, prática e indispensável. Atuo também como palestrante e criador de conteúdo, compartilhando experiências e conhecimentos para aproximar segurança, tecnologia e pessoas.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/igor-mateus-fran%C3%A7a-2304741a4/"
+        }
+      ]
+    },
+    "p17": {
+      "name": "Waltenne Carvalho",
+      "role": "Technical Product Owner | Organizador na PorteraTech e Embaixador LINUXtips.local Goiânia",
+      "bio": "Profissional de tecnologia com experiência em DevOps, SRE, automação e infraestrutura. Entusiasta de Linux, open source e cultura DevOps, também atua ativamente na comunidade de tecnologia de Goiás, contribuindo na organização de eventos e iniciativas como PorteraTech, DevOpsDays Goiânia e LINUXtips.local Goiânia. Acredita na tecnologia como ferramenta de colaboração, aprendizado e fortalecimento de comunidades.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/waltenne/"
+        }
+      ]
+    },
+    "p18": {
+      "name": "Hector Grecco Moraes Baptista Moreira",
+      "role": "Engineering Manager no iFood",
+      "bio": "Engineering Manager no iFood, com mais de 10 anos de experiência em tecnologia. Foi cofundador da Suney, adquirida pela Huawei, e já passou por empresas como PagSeguro, EBANX, Kovi e Volkswagen, atuando com engenharia de software, liderança, fintechs, segurança e sistemas de alta escala.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/hectorgrecco"
+        }
+      ]
+    },
+    "p19": {
+      "name": "Ghabryel Henrique Ferreira e Almeida",
+      "role": "Engenheiro de AI sênior, Google Developer Expert em Angular",
+      "bio": "Ghabryel Henrique é engenheiro de AI sênior, Google Developer Expert em Angular e criador de conteúdo técnico. Lidera o NASA Space Apps Challenge em Uberlândia e desenvolve a StreetEye AI, startup de visão computacional aplicada à infraestrutura urbana.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/ghabryelhenrique/"
+        }
+      ]
+    },
+    "p20": {
+      "name": "Ítalo Marques Rodrigues Silva",
+      "role": "Dev Full Stack & Cloud na eFreela",
+      "bio": "Ítalo Marques é desenvolvedor Full Stack na eFreela, onde atua na construção e evolução de aplicações web e Android, trabalhando com Angular, Ionic, Google Cloud e AWS, além de modelagem de dados com Firebase. É matemático pela UFG, cursando Engenharia de Computação no IF Goiano, e possui trajetória no ensino de programação e robótica.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/italo-marques-rodrigues-silva-"
+        }
+      ]
+    },
+    "p21": {
+      "name": "Eryk Ferreira Fontes",
+      "role": "Desenvolvedor Full-Stack Sênior na Afiliaxpay",
+      "bio": "Eryk Fontes é Desenvolvedor Full-Stack Sênior, com mais de 10 anos de experiência na área de tecnologia. Iniciou sua trajetória na programação aos 14 anos e, desde então, construiu uma carreira atuando em diferentes setores, incluindo órgãos públicos, fintechs e empresas de tecnologia.\n\nAlém de desenvolver soluções e sistemas, também atua como palestrante, criador de conteúdo e organizador de eventos de tecnologia, compartilhando experiências e incentivando novos profissionais a ingressarem na área.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/erykfontes"
+        }
+      ]
+    },
+    "p22": {
+      "name": "Marco Túlio Todeschini Coelho",
+      "role": "Desenvolvedor de Software Sênior na Datainfo",
+      "bio": "Sou Analista/Desenvolvedor de Software com foco em Mobile, já tendo passado por diversas empresas, de startups até multinacionais. Hoje, trabalho com desenvolvimento Mobile dentro da CAPES fazendo uso de ferramentas de IA, e desejo compartilhar com outros desenvolvedores maneiras pelas quais eles podem avançar suas carreiras usando essas ferramentas.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/marcottc/"
+        }
+      ]
+    },
+    "p23": {
+      "name": "José Mário Pereira Figueiredo",
+      "role": "Analista de sistemas - Grupo Zucatelli",
+      "bio": "Desenvolvedor Multiplataforma, especialista em Flutter, e community leader como organizador do GDG Campo Mourão. Além de coordenar e palestrar em eventos de tecnologia por todo o Paraná, ministra workshops práticos de IA e desenvolvimento mobile. Une o mundo do software e do hardware através de sua graduação em Engenharia Eletrônica na UTFPR.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/josemariofigueiredo"
+        }
+      ]
+    },
+    "p25": {
+      "name": "Vanessa Sousa",
+      "role": "Designer conversacional de IAs",
+      "bio": "UX Writer e Designer conversacional de IAs | Formada em ADS | Palestrante | Líder de comunidade | Árbitra de Robótica | Mãe de pet, aquariana raiz, maluca por shows e Coca Cola.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/vanessa20sousa"
+        }
+      ]
+    },
+    "p26": {
+      "name": "Thiago Nunes da Costa",
+      "role": "Analista de Sistemas na TV Anhanguera | Pesquisador em Inteligência Artificial e Sistemas Inteligentes",
+      "bio": "Thiago Nunes é desenvolvedor de software, Google AI Professional e pesquisador em Inteligência Artificial, sistemas inteligentes e tecnologias emergentes. Atua na TV Anhanguera criando soluções para TV 3.0, automação e inovação aplicada ao ecossistema de broadcast. Também desenvolve projetos que conectam IA, energia e mobilidade elétrica. Já palestrou sobre aplicações de Inteligência Artificial na produção audiovisual e busca transformar pesquisa e tecnologia em soluções aplicadas a problemas reais.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/thiago-nunes-9570a9162/"
+        }
+      ]
+    },
+    "p27": {
+      "name": "Débora Sales",
+      "role": "Responsável por DHO na TOTVS Brasil Central e Mentora",
+      "bio": "Psicóloga formada pela UFMT, com especializações em Recursos Humanos, Avaliação Psicológica e Neurociência Aplicada ao Comportamento e Desenvolvimento Humano. Atuo estrategicamente em DHO, estruturando programas que impulsionem a performance de pessoas e organizações. Possuo experiência em estratégias de desenvolvimento, cultura organizacional e gestão por competências. Uno neurociência e prática em metodologias de gestão de pessoas, buscando aprendizagem contínua e evolução humana no ambiente corporativo.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/deborasalescarvalho"
+        }
+      ]
+    },
+    "p28": {
+      "name": "Natália Ambrósio",
+      "role": "QA na Logiks",
+      "bio": "Natália (Naty) é profissional de QA e roteirista, com trajetória iniciada na publicidade e consolidada, posteriormente, na área de tecnologia. Atua na interseção entre tecnologia e comunicação/audiovisual, conciliando as duas frentes de forma simultânea e complementar. Em 2025, ministrou palestra sobre transição de carreira após os 30+. Nesta apresentação, discute a ideia de que processos de transição profissional exigem a escolha de um único caminho, propondo, a partir de sua própria trajetória, uma reflexão sobre carreiras multipotenciais e não lineares.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/natalia-ambrosioqa/"
+        }
+      ]
+    },
+    "p29": {
+      "name": "Ana Luiza Reis Dias Guadelup",
+      "role": "Product Owner e Mestranda em Comunicação na UFG",
+      "bio": "Product Owner com 5 anos em produtos digitais, fundadora e CEO da Viajadoras, app de comunidade feminina lançado na App Store e na Google Play, projeto selecionado para o Programa Centelha 3 (FAPEG). Sua atuação inclui os segmentos de postos de combustível, gestão portuária, SaaS de marketing, ambiente regulado no setor público de transportes e ERP de varejo e distribuição. Mestranda em Comunicação pela UFG, é mentora em hackathons e integra a organização da comunidade Portera Tech.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/analuizareisdias/"
+        }
+      ]
+    },
+    "p30": {
+      "name": "Camis Moreira",
+      "role": "Coordenador de Tecnologia",
+      "bio": "Camis Moreira é profissional de tecnologia, palestrante, mentora e fundadora da Portera Tech. Atua com liderança, gestão de pessoas, soft skills, diversidade, comunidades e carreira em tecnologia. Desenvolve conteúdos, treinamentos e eventos voltados à formação de profissionais e líderes, promovendo ambientes mais humanos, colaborativos e saudáveis.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/camismoreira/"
+        }
+      ]
+    },
+    "p31": {
+      "name": "Geovana Pereira Correia",
+      "role": "Responsável pelo Senai Hub Goiás e Doutoranda em Comunicação UFG",
+      "bio": "Geovana Correia é pesquisadora, comunicadora e profissional de Tecnologia e Inovação. Responsável pelo SENAI Hub Goiás, atua na conexão entre indústria, inovação, comunicação e gestão da informação. É doutoranda em Comunicação pela UFG, onde pesquisa a informação como infraestrutura da comunicação da inovação no Brasil. Sua trajetória é marcada pela atuação em ecossistemas de inovação, estratégia, comunicação e desenvolvimento de projetos, aproximando conhecimento, tecnologia e negócios para transformar ideias em resultados.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/geocomunica"
+        }
+      ]
+    },
+    "p32": {
+      "name": "Lucas Lemos",
+      "role": "Software Engineer",
+      "bio": "Software Engineer com mais de 10 anos de experiência na construção de sistemas escaláveis e, atualmente, com forte atuação em engenharia de IA. Trabalha com aplicações baseadas em LLMs, sistemas agênticos e a infraestrutura necessária para torná-los confiáveis em produção.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://linkedin.com/in/lucashenriqueblemos"
+        }
+      ]
+    },
+    "p33": {
+      "name": "João Pedro Constantino",
+      "role": "Embaixador AWS",
+      "bio": "Formado em Ciência da Computação pela UFG, João Constantino é Embaixador AWS com foco em engenharia de confiabilidade e FinOps, e voz ativa na comunidade dev de Goiânia.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/joaoconstantinodev"
+        }
+      ]
+    },
+    "p34": {
+      "name": "Isabella de Sousa Castro",
+      "role": "Analista de Inovação - Porto Digital",
+      "bio": "Analista de Inovação com experiência em tecnologia, projetos, empreendedorismo e desenvolvimento de soluções. Atua na conexão entre negócios, tecnologia e ecossistemas de inovação, apoiando projetos desde a identificação de problemas até a validação e estruturação de soluções. Possui experiência com tecnologia, automação, produtos digitais e comunidades de inovação.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/isabella-c-2a67b2157/"
+        }
+      ]
+    },
+    "p35": {
+      "name": "Maria Luize Pinheiro",
+      "role": "GDE",
+      "bio": "Maria Luize Pinheiro é engenheira da computação, mestre em ciência da computação e pesquisadora especializada em Machine Learning e Deep Learning, com foco em visão computacional aplicada a dados geoespaciais. Participa da equipe de zona costeira e mineração no projeto MapBiomas, contribuindo para o mapeamento e monitoramento ambiental de classes presentes na zona costeira brasileira e mineração na Amazônia. Além de sua atuação técnica, é uma entusiasta da divulgação científica, buscando promover e ampliar o conhecimento dessa área no meio computacional.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/marialuize"
+        }
+      ]
+    },
+    "p36": {
+      "name": "Rubens de Almeida Zimbres",
+      "role": "Senior AI Security Engineer em Zendata",
+      "bio": "Meu nome é Rubens Zimbres, sou Senior AI Security Engineer em uma startup de San Francisco, certificado em AWS e Google Cloud, PhD em Administração de Empresas. Sou Google Developer Expert desde 2023 e já ministrei palestras no BlackHat e Google Cloud NEXT '24 e '25.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/rubens-zimbres/"
+        }
+      ]
+    },
+    "p37": {
+      "name": "Fabio de Oliveira Xavier",
+      "role": "Consultor de Dados e IA em projetos governamentais | Cofundador do Grupo Noah",
+      "bio": "Fabio Xavier é engenheiro de software, empreendedor e consultor de Dados e Inteligência Artificial em projetos governamentais, onde atua em iniciativas voltadas à implantação e adoção prática de IA, conectando tecnologia, dados e processos institucionais.\n\nÉ cofundador do Grupo Noah, iniciativa de tecnologia e inovação voltada à criação de produtos digitais e aplicação de IA em problemas reais de negócio.\n\nTambém atua como mentor voluntário de jovens, adolescentes e profissionais em transição de carreira, ajudando pessoas a ingressarem e se desenvolverem no mercado de tecnologia.\n\nSua atuação combina engenharia de software, dados, IA, inovação e empreendedorismo, com interesse especial em como transformar Inteligência Artificial de experimentos e provas de conceito em soluções que efetivamente funcionem no dia a dia.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/fabio-o-xavier/"
+        }
+      ]
+    },
+    "p38": {
+      "name": "Yasmin Vitória Costa de Lima",
+      "role": "Desenvolvedora Mobile e de Inteligência Artificial e Líder de Comunidade",
+      "bio": "Yasmin Vitória Costa é profissional de tecnologia, com experiência em desenvolvimento mobile e atuação crescente na área de Inteligência Artificial. Certificada como AWS Certified Machine Learning Engineer – Associate, pesquisa e desenvolve soluções envolvendo IA, Machine Learning e tecnologias on-device. É líder da SomosTech, comunidade que incentiva e conecta mulheres na tecnologia, Embaixadora Estudantil do Google e participante ativa do ecossistema de comunidades de tecnologia em Brasília, contribuindo com iniciativas como GDG, AWS e FLISoL. Atualmente, busca unir tecnologia, inovação e impacto real por meio de projetos e iniciativas que tornem a tecnologia mais acessível e diversa.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/yasmin-costaa/"
+        }
+      ]
+    },
+    "p39": {
+      "name": "Giovanna Vargas",
+      "role": "CEO da WiMilk | Medicina Veterinária, Marketing e Negócios",
+      "bio": "Giovanna Vargas é CEO da WiMilk, onde lidera a validação científica da solução, a captação de recursos e as parcerias no Brasil e no exterior. Tem formação em Medicina Veterinária pela UEG, atuação em marketing e negócios, e é pesquisadora do CNPq.",
+      "color": "var(--p-blue)",
+      "links": []
+    },
+    "p40": {
+      "name": "Luca Plaster",
+      "role": "CTO da WiMilk | Inteligência Artificial e Visão Computacional",
+      "bio": "Luca Plaster é CTO da WiMilk, onde lidera a engenharia, a arquitetura de dados e o desenvolvimento dos modelos de visão computacional. Tem formação em Ciência da Computação pela UFG e atua como pesquisador no CEIA/UFG.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://br.linkedin.com/in/luca-plaster-97494720b"
+        }
+      ]
+    },
+    "p41": {
+      "name": "Alejandro Núñez",
+      "role": "Mestrando em Ciência da Computação na UNICAMP",
+      "bio": "Mestrando em Ciência da Computação na Universidade Estadual de Campinas (UNICAMP), onde desenvolve pesquisas sobre avaliação de sistemas multiagentes baseados em Large Language Models (LLMs). Atua nas áreas de agentes de IA, sistemas multiagentes e desenvolvimento de ferramentas e metodologias para avaliação de sistemas inteligentes.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "Cartaz da palestra",
+          "url": "/img/alejandro/cartaz.webp"
+        },
+        {
+          "label": "Sobre Alejandro",
+          "url": "/img/alejandro/perfil.webp"
+        },
+        {
+          "label": "Resumo da palestra",
+          "url": "/img/alejandro/resumo.webp"
+        }
+      ]
+    },
+    "p42": {
+      "name": "Rodrigo Geraldino Feitosa Silva",
+      "role": "Software Engineer & Applied AI Developer | Pesquisador na UFG",
+      "bio": "Desenvolvedor de software e estudante de Sistemas de Informação na UFG, com experiência em backend, sistemas distribuídos e IA aplicada. Atua com Java, Python e TypeScript, desenvolvendo APIs, automações e soluções com LLMs e agentes de IA. É Google Student Ambassador 2026 e pesquisador na UFG, além de participar de iniciativas de inovação e comunidades de tecnologia.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/rodrigogeraldino/"
+        }
+      ]
+    },
+    "p43": {
+      "name": "Isadora Mesquita",
+      "role": "Cientista de Dados no iFood",
+      "bio": "Cientista de Dados no iFood, bacharel em Inteligência Artificial pela UFG e pesquisadora egressa do CEIA-UFG. Atua na construção de soluções de IA em produção e fala sobre carreira, protagonismo e mulheres na tecnologia.",
+      "color": "var(--p-blue)",
+      "links": []
+    },
+    "p45": {
+      "name": "Matheus Honorato",
+      "role": "Programador da equipe",
+      "bio": "Tem 16 anos e participa da robótica há quatro anos. É programador da equipe.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "Foto da equipe de robótica",
+          "url": "/img/speakers/equipe-robotica.webp"
+        }
+      ]
+    },
+    "p46": {
+      "name": "Eduardo Marques",
+      "role": "Projetista da equipe (CAD)",
+      "bio": "Tem 15 anos e participa da robótica há quatro anos. Faz os desenhos técnicos da equipe.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "Foto da equipe de robótica",
+          "url": "/img/speakers/equipe-robotica.webp"
+        }
+      ]
+    },
+    "p47": {
+      "name": "Calebe Gabriel",
+      "role": "Projetista da equipe (CAD)",
+      "bio": "Tem 15 anos e participa da robótica há três anos. Faz os desenhos técnicos da equipe.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "Foto da equipe de robótica",
+          "url": "/img/speakers/equipe-robotica.webp"
+        }
+      ]
+    },
+    "p44": {
+      "name": "Thalles Bruno Santos",
+      "role": "Desenvolvedor no Estado de Goiás Professor na Escola do Futuro",
+      "bio": "Sou desenvolvedor de software Full-Stack no Governo de Goiás e professor na Escola do Futuro de Goiás e no ensino superior. Possuo aproximadamente 10 anos de experiência combinando atuação no mercado de tecnologia e docência em Computação. Ao longo da minha trajetória, tenho atuado no desenvolvimento de sistemas e soluções corporativas, com experiência em tecnologias como .NET, C# e desenvolvimento web, além do ensino de disciplinas relacionadas à programação e Engenharia de Software. Atualmente, dedico-me também ao estudo de Inteligência Artificial, com interesse especial na aplicação de LLMs e agentes de IA aos processos de desenvolvimento de software.",
+      "color": "var(--p-blue)",
+      "links": []
+    },
+    "p15": {
+      "name": "Alyce Suza",
+      "role": "Information Security Specialist",
+      "bio": "Alyce Suza é engenheira, mestranda e especialista em segurança da informação na Serendipe Instituto de Ciências e Tecnologia, onde atua com segurança aplicada, governança, DevSecOps, privacidade e proteção de ambientes e produtos digitais. Também é diretora regional da Associação Brasileira de Segurança Cibernética e faz parte da organização da Portera Tech, contribuindo para o fortalecimento das comunidades de tecnologia e cibersegurança em Goiás. Sua trajetória conecta engenharia, pesquisa e comunidade, com interesse especial em transformar segurança em algo mais próximo de quem desenvolve tecnologia.",
+      "color": "var(--p-blue)",
+      "links": [
+        {
+          "label": "LinkedIn",
+          "url": "https://www.linkedin.com/in/alyce-suza/"
+        }
+      ]
+    }
+  }
+}

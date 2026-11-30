@@ -1,0 +1,1 @@
+export const VISITOR_TICKET = 'DFC26-VISITANTE';
