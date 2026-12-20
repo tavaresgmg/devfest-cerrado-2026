@@ -1,16 +1,20 @@
-# DevFest Cerrado 2026 — app do evento
+# DevFest Cerrado 2026
 
-App usado pelos participantes do DevFest Cerrado 2026, em Goiânia, no dia 28/11/2026. Reúne programação, agenda pessoal, mapa do local, reservas de mentorias e workshops, pontuação por QR Code, ranking, lojinha de brindes e sorteio ao vivo.
+Aplicativo do evento realizado em Goiânia em 28 de novembro de 2026. A programação, o mapa e as reservas de mentorias ficavam no celular de quem participava.
 
-O evento terminou e o app saiu do ar. Este repositório guarda o código como referência. Não contém dados de participantes nem credenciais, e as fotos de palestrantes e organizadores foram removidas.
+[Ver telas](https://gtechgo.com/#devfest) · [Fila de mentorias](worker/mentorship.ts#L21-L28) · [Execução local](#execução-local) · [Testes](#testes)
 
-## Números do dia
+[![Telas de início, mapa e coleção de mascotes do DevFest Cerrado](docs/images/overview.webp)](https://gtechgo.com/#devfest)
 
-- 533 pessoas cadastradas
-- 6.282 leituras de QR Code
-- 2.266 avaliações de palestras
-- 233 reservas de mentorias e workshops
-- 85 mil requisições atendidas em produção
+O serviço saiu do ar após o evento. A versão pública roda com dados de demonstração e preserva a lógica do aplicativo. Os dados de inscrição e as fotos de palestrantes e organizadores foram removidos.
+
+## O dia do evento
+
+| Pessoas cadastradas | Reservas de mentorias e workshops | Leituras de QR Code | Avaliações de palestras |
+| ---: | ---: | ---: | ---: |
+| 533 | 233 | 6.282 | 2.266 |
+
+A API atendeu cerca de **85 mil requisições**. Uma das regras mais importantes era o que fazer quando alguém reservava uma vaga e faltava. Dez minutos depois do início da mentoria, o app liberava as vagas sem confirmação para quem estava na fila. Veja [a implementação](worker/mentorship.ts) e [os testes de integração](tests/api/api.check.mjs).
 
 ## O que o app faz
 
@@ -34,7 +38,7 @@ O evento terminou e o app saiu do ar. Este repositório guarda o código como re
 | Push | Web Push (VAPID e `aes128gcm`) escrito com WebCrypto, sem biblioteca |
 | Testes | Miniflare para a API e Playwright para as telas |
 
-## Organização do código
+## Guia do código
 
 ```
 src/                 interface
@@ -60,7 +64,7 @@ tests/               api (Miniflare), e2e (Playwright) e unit
 - **Relógio do evento:** o servidor trabalha em minutos desde a meia-noite do dia do evento. No modo de demonstração, o relógio pode ser simulado para ensaiar o dia inteiro.
 - **Offline primeiro:** programação e agenda funcionam sem rede, e a agenda pendente sincroniza quando a conexão volta.
 
-## Como rodar
+## Execução local
 
 Testado com Node 26 e Python 3.
 
